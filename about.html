@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="zh-Hant-TW">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About Us - Bakery</title>
+    <title>關於我們｜手作烘焙坊</title>
     <script src="js/app.js" defer></script>
     <link
         href="https://fonts.googleapis.com/css2?family=Cabin&family=Herr+Von+Muellerhoff&family=Poiret+One&family=Source+Sans+Pro:wght@700&display=swap"
@@ -23,19 +23,19 @@
                     <i class="fas fa-bars"></i>
                     <i class="fas fa-times"></i>
                 </div>
-                <a href="index.html" class="logo">Bakery</a>
+                <a href="index.html" class="logo">手作烘焙坊</a>
                 <ul class="nav-list">
                     <li class="nav-item">
-                        <a href="index.html" class="nav-link">Home</a>
+                        <a href="index.html" class="nav-link">首頁</a>
                     </li>
                     <li class="nav-item">
-                        <a href="about.html" class="nav-link active">About Us</a>
+                        <a href="about.html" class="nav-link active">關於我們</a>
                     </li>
                     <li class=" nav-item">
-                        <a href="about.html#reservation" class="nav-link">Reservation</a>
+                        <a href="about.html#reservation" class="nav-link">預約訂位</a>
                     </li>
                     <li class="nav-item">
-                        <a href="bakers.html" class="nav-link">Bakers</a>
+                        <a href="bakers.html" class="nav-link">烘焙師</a>
                     </li>
                 </ul>
             </nav>
@@ -53,20 +53,15 @@
             <div class="row">
                 <div class="description padding-right animate-left">
                     <div class="global-headline">
-                        <h2 class="sub-headline">
-                            Read
-                        </h2>
-                        <h3 class="headline headline-dark">Our Story</h3>
+                        <h2 class="sub-headline">細讀初心</h2>
+                        <h3 class="headline headline-dark">我們的故事</h3>
                         <div class="asterisk"><i class="fas fa-asterisk"></i></div>
                     </div>
-                    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Omnis harum, deserunt repellendus culpa
-                        animi minus similique
-                        blanditiis repudiandae nisi, explicabo</p>
-                    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Hic veritatis perferendis molestias
-                        eius velit repellendus</p>
+                    <p>我們的故事，從對麵包的喜愛開始。將簡單的材料交給時間與雙手，慢慢烘焙出令人想念的香氣。</p>
+                    <p>從第一口酥香到最後一口餘韻，我們希望每一份作品，都能成為你日常裡的小小幸福。</p>
                 </div>
                 <div class="image animate-right">
-                    <img class="animate-top" src="images/about-img-2.jpeg" alt="bread">
+                    <img class="animate-top" src="images/about-img-2.jpeg" alt="手作烘焙麵包">
                 </div>
             </div>
         </div>
@@ -77,18 +72,15 @@
         <div class="container">
             <div class="row">
                 <div class="image padding-right margin-bottom animate-left">
-                    <img src="images/about-img-1.jpeg" alt="bread">
+                    <img src="images/about-img-1.jpeg" alt="手作烘焙麵包">
                 </div>
                 <div class="description animate-right">
                     <div class="global-headline">
-                        <h2 class="sub-headline">
-                            Bread
-                        </h2>
-                        <h3 class="headline headline-dark">So Good</h3>
+                        <h2 class="sub-headline">手作麵包</h2>
+                        <h3 class="headline headline-dark">簡單的美好</h3>
                         <div class="asterisk"><i class="fas fa-asterisk"></i></div>
                     </div>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Adipisci voluptatum dolor earum
-                        accusamus suscipit. Officia atque vitae excepturi deserunt nihil?</p>
+                    <p>麵包的美好，藏在香脆外皮與柔軟內裡之間。細細品嚐，感受每一次揉製與烘烤累積的用心。</p>
                 </div>
             </div>
         </div>
@@ -98,20 +90,20 @@
     <section id="reservation" class="reservation">
         <div class="container">
             <div class="reservation__container">
-                <h4>Book Your Table</h4>
+                <h4>預約你的美好時光</h4>
                 <form action="#" class="reservation__form">
-                    <select name="persons">
-                        <option>1 Person</option>
-                        <option>2 Person</option>
-                        <option>3 Person</option>
-                        <option>4 Person</option>
-                        <option>5 Person</option>
-                        <option>6 Person</option>
-                        <option>7 Person</option>
+                    <select name="persons" aria-label="用餐人數">
+                        <option>1 位</option>
+                        <option>2 位</option>
+                        <option>3 位</option>
+                        <option>4 位</option>
+                        <option>5 位</option>
+                        <option>6 位</option>
+                        <option>7 位</option>
                     </select>
-                    <input type="date" class="reservation__date">
-                    <input type="time" class="reservation__time">
-                    <button class="btn btn-primary submit__reservation">Book Now</button>
+                    <input type="date" class="reservation__date" aria-label="預約日期">
+                    <input type="time" class="reservation__time" aria-label="預約時間">
+                    <button class="btn btn-primary submit__reservation">立即預約</button>
                 </form>
             </div>
         </div>
@@ -121,18 +113,17 @@
     <footer>
         <div class="container">
             <div class="back-to-top">
-                <a href="#hero"><i class="fas fa-chevron-up"></i></a>
+                <a href="#hero" aria-label="回到頁首"><i class="fas fa-chevron-up"></i></a>
             </div>
             <div class="footer__content">
                 <div class="footer__content-about animate-top">
-                    <h4>About Bakery</h4>
+                    <h4>關於烘焙坊</h4>
                     <div class="asterisk"><i class="fas fa-asterisk"></i></div>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam unde accusantium sit repudiandae
-                        incidunt quod eius recusandae blanditiis voluptates consectetur?</p>
+                    <p>我們相信，用心烘焙的滋味能為生活增添溫暖。歡迎走進手作烘焙坊，一起感受麵包與點心帶來的幸福。</p>
                 </div>
                 <div class="footer__content-divider animate-bottom">
                     <div class="social-media">
-                        <h4>Follow Us</h4>
+                        <h4>追蹤我們</h4>
                         <ul class="social-icons">
                             <li>
                                 <a href="#">
@@ -157,15 +148,16 @@
                         </ul>
                     </div>
                     <div class="newsletter-container">
-                        <h4>Newsletter</h4>
-                        <form action="" class="newsletter-form">
+                        <h4>訂閱最新消息</h4>
+                        <form action="" class="newsletter-form" id="newsletterForm">
                             <div class="newsletter-form-box">
-                                <input type="text" class="newsletter-input" placeholder="Your email address...">
-                                <button class="newsletter-btn" type="submit">
+                                <input type="email" required class="newsletter-input" placeholder="請輸入電子郵件地址" aria-label="電子郵件地址">
+                                <button class="newsletter-btn" type="submit" aria-label="訂閱最新消息">
                                     <i class="fas fa-envelope"></i>
                                 </button>
                             </div>
                         </form>
+                        <p class="success-message" role="status" id="successMessage" style="display:none;margin-top:10px">此表單僅供展示，尚未開放電子報訂閱。</p>
                     </div>
                 </div>
             </div>

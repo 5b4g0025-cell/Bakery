@@ -1,22 +1,15 @@
-# Bakery
- 
- <img src="images/screenshot.jpg" alt="project">
+# 手作烘焙坊
 
-Bakery is a mobile first, clean and responsive template built for a bakery.
+這是一套採用行動裝置優先設計的響應式烘焙坊網站範本。所有頁面預設顯示繁體中文。
 
-Built using HTML, CSS and Javascript.
+網站以 HTML、CSS 和 JavaScript 製作，透過 ScrollReveal 在捲動頁面時逐步顯示內容。圖片來自 Unsplash 與 Pexels。
 
-Scroll Reveal, a Javascript library that reveal elements when a user scroll into them is also used in the project.
+## 網站導覽
 
-All the images were gotten from Unsplash and Pexels.
+1. [首頁](index.html) 介紹烘焙坊的故事與精選品項。
+2. [關於我們](about.html) 分享烘焙理念，並展示訂位表單。
+3. [烘焙師團隊](bakers.html) 展示團隊照片與招募資訊。
 
-The project contains three pages which are:
+訂位和電子報表單僅供展示，尚未串接後端服務。
 
-1. The Homepage
-
-2. About Page - This contains few details about the bakery.
-
-3. Bakers - This page contains a gallery of the bakers.
-
-
-Live Url = https://abdulsamadayoade.github.io/Bakery
+[原始英文範本](https://abdulsamadayoade.github.io/Bakery) · [原版畫面](images/screenshot.jpg)

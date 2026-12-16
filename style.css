@@ -759,3 +759,25 @@ footer .asterisk {
         transform: translateY(-1rem);
     }
 }
+/* Traditional Chinese typography */
+html:lang(zh-Hant-TW) {
+    --main-font: "PingFang TC", "Microsoft JhengHei", sans-serif;
+    --secondary-font: "Noto Serif TC", "PMingLiU", serif;
+    --body-font: "PingFang TC", "Microsoft JhengHei", sans-serif;
+    --headings-font: "Noto Serif TC", "PMingLiU", serif;
+}
+html:lang(zh-Hant-TW) .sub-headline {
+    font-size: clamp(2.8rem, 4vw, 4.6rem);
+    line-height: 1.5;
+    letter-spacing: .2rem;
+    margin-bottom: 1.2rem;
+}
+html:lang(zh-Hant-TW) .sub-headline::first-letter { font-size: inherit; }
+html:lang(zh-Hant-TW) h1.headline {
+    font-size: clamp(3.2rem, 6vw, 5.5rem);
+    line-height: 1.6;
+}
+html:lang(zh-Hant-TW) .headline-dark { letter-spacing: .3rem; margin-right: 0; }
+html:lang(zh-Hant-TW) input,
+html:lang(zh-Hant-TW) select,
+html:lang(zh-Hant-TW) button { font-family: var(--body-font); }
